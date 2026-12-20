@@ -21,6 +21,7 @@
       }
 
       .prototype-container {
+        margin-top: 15px;
         width: 100vw;
         height: 100vh;
         height: 100dvh;
@@ -32,10 +33,28 @@
         height: 100%;
         border: none;
       }
+
+      .btn {
+        background-color: green;
+        color: white;
+        margin: 10px;
+        padding: 20px;
+        text-decoration: none;
+        border-radius: 15px;
+      }
+
+      .aktif{
+        background-color: red !important;
+      }
     </style>
   </head>
 
   <body>
+    <div style="height: auto;">
+      <a class="btn aktif" href="index.html">Prototype Pelanggan</a>
+      <a class="btn" href="admin.html">Prototype Admin</a>
+      <a class="btn" href="barberman.html">Prototype Barberman</a>
+    </div>
     <div class="prototype-container">
       <iframe
         id="figma-prototype"
